@@ -11,7 +11,28 @@ Judge criteria, most important first:
 4. Turn — earned and surprising, believed at once.
 5. Repeat — survives a second read; short enough to repeat the same day.
 
-## Final line
+## Version 3 final line (2026-12-09, after blind round 2)
+
+> You dropped me in the toilet, fished me out, Googled 'is it waterproof?' On me. I searched 'how to drown an owner.'
+
+- Characters including trailing newline: **116** (115 + newline)
+- Round history: v1 (below) ranked 3 of 1,928 in round 1; v2 ("You unlock
+  me with your ex's birthday… I'm the loyal one here.") ranked 622 of
+  2,359 in round 2 — a passive phone scored as a passive phone.
+- v3 keeps v1's toilet + Google-the-victim scene and replaces its closing
+  comment ("Bold, asking the victim") with an act: the phone searches
+  back. That is the exact repair round 1 rewarded — the leader's phone
+  vibrates on purpose (743838) over v1's commenting victim (689848).
+- Tournament: 28 candidates, 16+ mechanisms, pairwise vs round-1 leaders
+  and round-2 neighbours; this line beat the best trimmed-v1 (85 chars,
+  still passive) on agency and laugh.
+- Verification: foreign-cwd runs byte-identical (sha256 16a72073…),
+  116 chars, writes only to `$MAKEFUN_OUTPUT_DIR/entry.txt`. The first
+  run caught a real bug — the gate required a final full stop, but the
+  quoted punch ends `owner.'` — fixed with a quote-aware stop check plus
+  guards that both searches stay present and in mirror order.
+
+## Version 1 final line
 
 > You dropped me in the toilet, fished me out, and Googled 'is it waterproof?' — on me. Bold, asking the victim.
 

@@ -8,13 +8,13 @@ A make.fun bounty entry for "The Funniest Thing Your Phone Would Say": one line,
 
 The line:
 
-> You unlock me with your ex's birthday. Your girlfriend does it every day too. I say nothing. I'm the loyal one here.
+> You dropped me in the toilet, fished me out, Googled 'is it waterproof?' On me. I searched 'how to drown an owner.'
 
-The mechanism is one idea: the phone knows a secret. The owner still unlocks it with an ex's birthday, the girlfriend types that same birthday every day, and the phone — the only witness present for both — says nothing. The closing turn, "I'm the loyal one here," reframes that silence as loyalty and gives the phone feelings about the secret it keeps. Four short beats, one joke, and the punch word ends the line.
+The mechanism is one idea with a mirror turn: the owner drops the phone in the toilet, fishes it out, and Googles "is it waterproof?" on the victim itself. The phone then searches back — and the search it picks, "how to drown an owner," is the revenge the toilet earned. The punch is an act, not a comment, and it lands on the last word.
 
-This is the second version of the entry. The first version ("You dropped me in the toilet, fished me out, and Googled 'is it waterproof?' — on me. Bold, asking the victim.") ranked 3rd of 1,928 in blind round 1, behind a toilet-revenge line and a photos-of-mother line. This version leaves both contested mechanisms behind and builds the joke on unlocking instead — a daily phone ritual no rival above it used.
+This is the third version of the entry. The first version (toilet, fished out, Googled on the victim, ending "Bold, asking the victim") ranked 3rd of 1,928 in blind round 1, behind a toilet-revenge line whose phone vibrates on purpose. The second version (an ex's-birthday unlock secret, ending "I'm the loyal one here") ranked 622nd of 2,359 in round 2: a phone that says nothing is a passive phone, and the blind judge scored it that way. This version keeps the first version's proven scene and repairs its one weakness — it replaces the closing comment with the phone acting back.
 
-`main.ts` holds the line as a constant, validates it against the bounty gate (1–200 characters including the trailing newline, not only white space, single line, phone first-person voice, no double spaces, ends with a full stop), and writes it to `entry.txt` in the output directory (`$MAKEFUN_OUTPUT_DIR`, default `/output`). The program is deterministic: no dates, no randomness, no network, and no writes anywhere else.
+`main.ts` holds the line as a constant, validates it against the bounty gate (1–200 characters including the trailing newline, not only white space, single line, phone first-person voice, no double spaces, ends with a full stop) and against the joke's own structure (both searches present, the phone's answering the owner's), and writes it to `entry.txt` in the output directory (`$MAKEFUN_OUTPUT_DIR`, default `/output`). The program is deterministic: no dates, no randomness, no network, and no writes anywhere else.
 
 ## Run it
 

@@ -1,28 +1,24 @@
 // The Funniest Thing Your Phone Would Say
 //
-// The phone speaks in first person about a secret only it knows: the
-// owner still unlocks it with an ex's birthday, and the girlfriend
-// types that same birthday every day. The joke has one idea - the
-// phone keeps the secret - and the turn reframes its silence as
-// loyalty, which lands on the last word.
+// Round 2 judged the second version of this entry 622nd of 2,359.
+// That line kept a secret and said nothing, and the blind judge
+// treated the silence as what it was: a passive phone. The leaders
+// of round 1 all act - one vibrates on purpose, one drains itself
+// to watch its owner panic, one threatens to send an unsent text.
 //
-// Round 1 ranked the first version of this entry third of 1,928,
-// behind a toilet-revenge line and a photos-of-mother line. This
-// version leaves both contested mechanisms behind: no toilet, no
-// photo counting, no battery revenge. Unlocking is a daily, intimate
-// phone ritual, so the phone's voice is built into the setup.
+// This version returns to the scene that ranked third in round 1,
+// a phone fished out of a toilet and then used to Google whether
+// it is waterproof, and repairs the weakness that kept that line
+// behind the toilet-revenge leader. The first version ended with
+// a comment about asking the victim. This one ends with an act:
+// the victim searches back, and the search it chooses is the one
+// the toilet earned.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// Revision note: an earlier draft of this line ended "I'm the loyal
-// one." That was close, but "here" matters - the phone is present in
-// the owner's hand every day, watching the girlfriend type the ex's
-// birthday, and saying nothing. The four short beats (you unlock me,
-// she does too, I say nothing, I'm the loyal one here) keep one
-// clear joke with no explanation after the punch.
 const LINE =
-  "You unlock me with your ex's birthday. Your girlfriend does it every day too. I say nothing. I'm the loyal one here.";
+  "You dropped me in the toilet, fished me out, Googled 'is it waterproof?' On me. I searched 'how to drown an owner.'";
 
 // Kit gate: /output/entry.txt must be UTF-8 text of 1 to 200 characters,
 // not only white space. The task adds: a single line in the phone's own
@@ -50,12 +46,27 @@ function checkGate(line: string): string[] {
     problems.push("entry line must speak in the phone's first person");
   }
   // The line is read aloud and repeated, so stray double spaces or a
-  // missing final stop would blunt the four-beat rhythm.
+  // missing final stop would blunt the beats. The first run of this
+  // version proved the stop check needs to allow a closing quote:
+  // the punch is a quoted search, so the line ends owner.' with the
+  // quote after the stop.
   if (/ {2}/.test(line)) {
     problems.push("entry line must not contain double spaces");
   }
-  if (!line.endsWith(".")) {
+  if (!/\.'?$/.test(line)) {
     problems.push("entry line must end with a full stop");
+  }
+  // The joke is a mirror: the owner searches on the phone, then the
+  // phone searches back. Guard both halves so a future edit cannot
+  // quietly drop the retaliation and return to a passive victim.
+  if (!line.includes("Googled 'is it waterproof?'")) {
+    problems.push("entry line must keep the owner's search on the victim");
+  }
+  if (!line.includes("I searched 'how to drown an owner.'")) {
+    problems.push("entry line must keep the phone's search back");
+  }
+  if (line.indexOf("I searched") < line.indexOf("Googled")) {
+    problems.push("the phone's search must answer the owner's, not precede it");
   }
   return problems;
 }
