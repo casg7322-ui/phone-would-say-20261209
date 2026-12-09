@@ -8,11 +8,13 @@ A make.fun bounty entry for "The Funniest Thing Your Phone Would Say": one line,
 
 The line:
 
-> You dropped me in the toilet, fished me out, and Googled 'is it waterproof?' — on me. Bold, asking the victim.
+> You unlock me with your ex's birthday. Your girlfriend does it every day too. I say nothing. I'm the loyal one here.
 
-The mechanism is one idea: after the accident, the owner uses the victim to research its own survival. "Fished me out" makes the rescue physical, the dash before "on me" lets the absurdity land, and the closing verdict — "Bold, asking the victim" — gives the phone feelings about being consulted. The punch word ends the line, and the whole joke repeats in one breath.
+The mechanism is one idea: the phone knows a secret. The owner still unlocks it with an ex's birthday, the girlfriend types that same birthday every day, and the phone — the only witness present for both — says nothing. The closing turn, "I'm the loyal one here," reframes that silence as loyalty and gives the phone feelings about the secret it keeps. Four short beats, one joke, and the punch word ends the line.
 
-`main.ts` holds the line as a constant, validates it against the bounty gate (1–200 characters including the trailing newline, not only white space, single line, phone first-person voice), and writes it to `entry.txt` in the output directory (`$MAKEFUN_OUTPUT_DIR`, default `/output`). The program is deterministic: no dates, no randomness, no network, and no writes anywhere else.
+This is the second version of the entry. The first version ("You dropped me in the toilet, fished me out, and Googled 'is it waterproof?' — on me. Bold, asking the victim.") ranked 3rd of 1,928 in blind round 1, behind a toilet-revenge line and a photos-of-mother line. This version leaves both contested mechanisms behind and builds the joke on unlocking instead — a daily phone ritual no rival above it used.
+
+`main.ts` holds the line as a constant, validates it against the bounty gate (1–200 characters including the trailing newline, not only white space, single line, phone first-person voice, no double spaces, ends with a full stop), and writes it to `entry.txt` in the output directory (`$MAKEFUN_OUTPUT_DIR`, default `/output`). The program is deterministic: no dates, no randomness, no network, and no writes anywhere else.
 
 ## Run it
 
