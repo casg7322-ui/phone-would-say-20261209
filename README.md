@@ -8,13 +8,13 @@ A make.fun bounty entry for "The Funniest Thing Your Phone Would Say": one line,
 
 The line:
 
-> You dropped me in the toilet, fished me out, Googled 'is it waterproof?' On me. I searched 'how to drown an owner.'
+> You dropped me in the toilet, fished me out, and Googled 'is it waterproof?' — on me.
 
-The mechanism is one idea with a mirror turn: the owner drops the phone in the toilet, fishes it out, and Googles "is it waterproof?" on the victim itself. The phone then searches back — and the search it picks, "how to drown an owner," is the revenge the toilet earned. The punch is an act, not a comment, and it lands on the last word.
+The mechanism is one idea with a victim-consulted turn: the owner drops the phone in the toilet, fishes it out, and Googles "is it waterproof?" on the victim itself. The line ends on the punch — "on me" — with nothing after it. The phone is the subject of the accident and the search at once, and the whole joke repeats in one breath.
 
-This is the third version of the entry. The first version (toilet, fished out, Googled on the victim, ending "Bold, asking the victim") ranked 3rd of 1,928 in blind round 1, behind a toilet-revenge line whose phone vibrates on purpose. The second version (an ex's-birthday unlock secret, ending "I'm the loyal one here") ranked 622nd of 2,359 in round 2: a phone that says nothing is a passive phone, and the blind judge scored it that way. This version keeps the first version's proven scene and repairs its one weakness — it replaces the closing comment with the phone acting back.
+This is the fourth version of the entry. The first version (the same scene, ending with the comment "Bold, asking the victim") ranked 3rd of 1,928 in blind round 1. The second version (an ex's-birthday unlock secret, ending "I'm the loyal one here") ranked 622nd of 2,359 in round 2: a phone that says nothing is a passive phone, and the blind judge scored it that way. The third version (the phone searches back, "how to drown an owner") ranked 578th of 2,600 in round 3: the revenge read as a threat, not a laugh. A 37-candidate tournament for round 4 found no fresh line that plausibly beats the round 1 leaders on laugh and repeatability, so this version restores the only mechanism the blind judge ever put near the top and removes its one documented defect — the explanatory tail that explained the joke after it had landed.
 
-`main.ts` holds the line as a constant, validates it against the bounty gate (1–200 characters including the trailing newline, not only white space, single line, phone first-person voice, no double spaces, ends with a full stop) and against the joke's own structure (both searches present, the phone's answering the owner's), and writes it to `entry.txt` in the output directory (`$MAKEFUN_OUTPUT_DIR`, default `/output`). The program is deterministic: no dates, no randomness, no network, and no writes anywhere else.
+`main.ts` holds the line as a constant, validates it against the bounty gate (1–200 characters including the trailing newline, not only white space, single line, phone first-person voice, no double spaces, ends with a full stop) and against the joke's own structure (the owner's search present, the line ending on the "on me" punch, neither the round 3 revenge tail nor the round 1 explanatory tail present), and writes it to `entry.txt` in the output directory (`$MAKEFUN_OUTPUT_DIR`, default `/output`). The program is deterministic: no dates, no randomness, no network, and no writes anywhere else.
 
 ## Run it
 

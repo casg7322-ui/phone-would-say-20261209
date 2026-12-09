@@ -11,6 +11,36 @@ Judge criteria, most important first:
 4. Turn — earned and surprising, believed at once.
 5. Repeat — survives a second read; short enough to repeat the same day.
 
+## Version 4 final line (2026-12-09, after blind round 3)
+
+> You dropped me in the toilet, fished me out, and Googled 'is it waterproof?' — on me.
+
+- Characters including trailing newline: **86** (85 + newline); 88 bytes
+  (the em dash is 3 bytes, 1 character). Single line, exactly one `\n`.
+- Round history: v1 ranked 3 of 1,928 in round 1; v2 ranked 622 of
+  2,359 in round 2; v3 (below) ranked 578 of 2,600 in round 3 — the
+  dark revenge search read as a threat, not a laugh. Two clever
+  repairs in a row lost to the simple first version.
+- Tournament: 37 candidates, 24 mechanisms, pairwise vs round-3
+  neighbours 573–583 and the round-1 leaders. Verdict: NO WINNER —
+  all six fresh finalists clearly beat the neighbours above, none
+  plausibly beat the round-1 leaders on laugh + repeatability. The
+  fallback is this line: v1 with its one documented defect (the
+  explanatory "Bold, asking the victim" tail) removed, every proven
+  beat preserved. Pairwise: clear wins vs neighbours 573–577, v1, and
+  v3; narrow loss to the round-1 leader on voice/repeatability;
+  near-tie with round-1 rank 2.
+- Duplicate scan: exact text matches none of v1/v2/v3, the round-1
+  leaders, or the 30 distinct lines on the saved round boards
+  (rounds 1–3); the only near matches are our own v1 (same scene plus
+  the removed tail) and v3.
+- Verification: two foreign-cwd runs byte-identical (sha256
+  87c76c0e…), 86 chars, writes only to `$MAKEFUN_OUTPUT_DIR/entry.txt`
+  (grep audit: `mkdirSync(outputDir)` + `writeFileSync(join(outputDir,
+  …))`, no cwd or relative writes, nothing created in the foreign
+  cwd). Gate guards now require the owner's search, the closing
+  "— on me." punch, and the absence of both failed tails.
+
 ## Version 3 final line (2026-12-09, after blind round 2)
 
 > You dropped me in the toilet, fished me out, Googled 'is it waterproof?' On me. I searched 'how to drown an owner.'
